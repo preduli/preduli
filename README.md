@@ -22,4 +22,4 @@
   <img alt="Pac-Man comendo as contribuições" src="https://raw.githubusercontent.com/preduli/preduli/output/pacman-contribution-graph.svg">
 </picture>
 
-<p align="center"><code>git commit -m "comprometido" 💍</code></p>
+<p align="center">💗 status: em um relacionamento sério</p>
