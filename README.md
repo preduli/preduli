@@ -21,3 +21,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/preduli/preduli/output/pacman-contribution-graph-dark.svg">
   <img alt="Pac-Man comendo as contribuições" src="https://raw.githubusercontent.com/preduli/preduli/output/pacman-contribution-graph.svg">
 </picture>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Namorando-%F0%9F%92%97-ff69b4?style=for-the-badge" alt="Namorando" />
+</p>
