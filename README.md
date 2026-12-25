@@ -1,7 +1,7 @@
 <h2 align="center">Olá, meu nome é Preduli</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,nodejs,angular,nextjs,ts,html,tailwind,css,c,cs,py,php,react,rust,ps,figma,ai,notion,arduino,discordjs,bash,docker,git,linux,apple,androidstudio&perline=11" alt="Minhas tecnologias" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,nodejs,c,py,linux,ubuntu,bash,git,notion&perline=7" alt="Minhas tecnologias" />
 </p>
 
 <p align="center">
