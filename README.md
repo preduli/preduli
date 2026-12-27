@@ -9,12 +9,10 @@
   <a href="https://discord.com/users/1440174170192478349"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=preduli&show_icons=true&theme=github_dark&locale=pt-br" alt="Estatísticas do GitHub" />
-</p>
+<h3 align="center">Linguagens que mais uso</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=preduli&layout=compact&theme=github_dark&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,c" alt="JavaScript, TypeScript, Python e C" />
 </p>
 
 <picture>
